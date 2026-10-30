@@ -10,10 +10,9 @@ Welcome to the 張枍,Chang Yi wiki!
 
 © 2026 張枍,Chang Yi. All rights reserved. 絕對個體主權，宇宙見證，永不退讓。
 
-—— 張枍
+—— 張枍 ( 全網同名：何者來枍 ）
 
 立文于台灣時間2026年10月23日上午8點39分。
-
 
 ———
 
